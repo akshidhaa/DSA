@@ -1,0 +1,12 @@
+public class Main
+{
+	public static void main(String[] args) {
+		int[] arr={1,2,4,6,4};
+		int sum=0;
+		for(int num:arr)
+		{
+		    sum=sum+num;
+		    System.out.print(sum+" ");
+		}
+	}
+}
